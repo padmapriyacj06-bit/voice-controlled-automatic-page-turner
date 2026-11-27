@@ -23,6 +23,21 @@ Turning physical book pages requires manual dexterity that can be a barrier for 
 
 ---
 
+## Hardware Prototype
+
+| Hardware Prototype | Working Prototype (Top View) |
+| :---: | :---: |
+| ![Hardware Prototype](docs/images/prototype-overview.jpg) | ![Working Prototype](docs/images/prototype-working.jpg) |
+| *Adjustable reading frame with servo holders, rubber wheel lifter, and VC-02 module* | *Prototype holding an open book during automated page turning* |
+
+<p align="center">
+  <img src="docs/images/prototype-side-view.jpg" alt="Side View Angular Positioning Setup" width="420" />
+  <br />
+  <em>Side view showing the multi-view angular positioning stand</em>
+</p>
+
+---
+
 ## System Architecture
 
 ```mermaid
@@ -69,7 +84,9 @@ See [docs/vc02-commands.md](docs/vc02-commands.md) for UART protocol details and
 
 ---
 
-## Pin Configuration
+## Circuit & Pin Configuration
+
+![System Circuit Diagram](docs/images/circuit-diagram.png)
 
 | Module / Servo | Arduino Uno Pin | Role |
 | :--- | :--- | :--- |
@@ -93,6 +110,11 @@ voice-controlled-automatic-page-turner/
 │   └── voice_controlled_page_turner/
 │       └── voice_controlled_page_turner.ino   # Arduino Uno control firmware
 ├── docs/
+│   ├── images/
+│   │   ├── circuit-diagram.png                # System circuit schematic
+│   │   ├── prototype-overview.jpg             # Hardware prototype front view
+│   │   ├── prototype-working.jpg              # Working prototype with open book
+│   │   └── prototype-side-view.jpg            # Side view angular stand
 │   ├── hardware-and-wiring.md                 # Pinout, power rail, and mechanical notes
 │   └── vc02-commands.md                       # UART hex command mapping & turn sequence
 ├── hardware/
