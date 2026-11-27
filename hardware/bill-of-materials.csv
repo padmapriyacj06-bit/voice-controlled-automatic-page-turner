@@ -1,0 +1,14 @@
+S.No,Component,Quantity,Role / Description
+1,Arduino Uno (ATmega328P),1,Central control unit processing UART hex inputs and generating PWM signals
+2,AI Thinker VC-02 Voice Module,1,Offline voice recognition module transmitting 2-byte hex codes via UART
+3,MG995 Servo Motor,1,High-torque metal-gear handle actuator for forward/backward positioning
+4,SG90 Micro Servo Motor (Tyre),1,Drives the adhesive-coated rubber wheel to lift individual pages
+5,SG90 Micro Servo Motor (Flip),1,Transfers the lifted page to the opposite side
+6,SG90 Micro Servo Motor (Left Holder),1,Holds and stabilizes pages on the left side
+7,SG90 Micro Servo Motor (Right Holder),1,Holds and stabilizes pages on the right side
+8,Rubber Wheel with Adhesive Coating,1,Provides controlled friction to lift single pages reliably
+9,18650 Lithium-Ion Batteries (3.7V 2200mAh),2,Rechargeable portable power source
+10,TP4056 Charging Module,2,Safe lithium-ion charging with overcharge/over-discharge protection
+11,7805 Voltage Regulator,1,Regulates battery voltage to a stable 5V output
+12,Jumper Wires (M-M / M-F),1 set,Electrical interconnections between Arduino, VC-02, servos, and power rail
+13,Adjustable Mechanical Frame,1,Foam-board / wood-finish stand with angular support for varying book sizes
