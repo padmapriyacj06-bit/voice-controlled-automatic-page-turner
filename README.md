@@ -138,12 +138,10 @@ All 8 voice commands (`Forward`, `Backward`, `Turn`, `Turn Five`, `Turn Ten`, `H
 
 ---
 
-## Authors & Acknowledgements
+## Authors
 
 **Project Team (B.Tech ECE, 2025–26):**
-- **Amjum Shareef A S** (`KKE23EC010`)
-- **Padmapriya C J** (`NSS23EC093`)
-- **Mofaq Asfar A** (`NSS23EC081`)
-- **Sivaraman P K** (`LNSS23EC153`)
-
-**Guided by:** **Dr. Sreeleja N Unnithan**, Head of the Department, Dept. of Electronics and Communication Engineering, **NSS College of Engineering, Palakkad**.
+- **Amjum Shareef A S**
+- **Padmapriya C J**
+- **Mofaq Asfar A**
+- **Sivaraman P K**
