@@ -98,7 +98,6 @@ voice-controlled-automatic-page-turner/
 ├── hardware/
 │   └── bill-of-materials.csv                  # Complete hardware components list
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
 
@@ -148,7 +147,3 @@ All 8 voice commands (`Forward`, `Backward`, `Turn`, `Turn Five`, `Turn Ten`, `H
 - **Sivaraman P K** (`LNSS23EC153`)
 
 **Guided by:** **Dr. Sreeleja N Unnithan**, Head of the Department, Dept. of Electronics and Communication Engineering, **NSS College of Engineering, Palakkad**.
-
-## License
-
-This project is released under the [MIT License](LICENSE).
